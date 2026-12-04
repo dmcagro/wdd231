@@ -196,9 +196,7 @@ footer p {
     color: #e5bd65;
 }
 
-/* =========================
-   DISCOVER PAGE
-========================= */
+/* DISCOVER PAGE*/
 
 :root {
     --primary-color: #000000;
@@ -235,14 +233,6 @@ footer p {
     margin: 5px 0 0;
 }
 
-#menu-button {
-    margin-left: auto;
-    font-size: 1.5rem;
-    background: none;
-    border: none;
-    color: var(--white-color);
-    cursor: pointer;
-}
 
 #navigation {
     display: none;
@@ -405,12 +395,7 @@ footer p {
 
 /* Footer */
 
-footer {
-    background-color: var(--primary-color);
-    color: var(--white-color);
-    padding: 25px 15px;
-    margin-top: 30px;
-}
+
 
 .footer-container {
     display: flex;
