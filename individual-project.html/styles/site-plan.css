@@ -1,0 +1,150 @@
+/* GENERAL STYLES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #000000;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    color: #D4AF37;
+    margin-bottom: 0.5rem;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+section {
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+h2,
+h3 {
+    font-family: "Playfair Display", serif;
+}
+
+h2 {
+    border-bottom: 2px solid #D4AF37;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    color: #000000;
+}
+
+/* COLOR SAMPLES */
+
+.color-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-box {
+    padding: 1rem;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.black {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.gold {
+    background-color: #D4AF37;
+    color: #000000;
+}
+
+.white {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid #000000;
+}
+
+/* TYPOGRAPHY */
+
+.playfair {
+    font-family: "Playfair Display", serif;
+}
+
+.roboto {
+    font-family: "Roboto", sans-serif;
+}
+
+/* WIREFRAME PLACEHOLDERS */
+
+.wireframe-placeholder {
+    border: 2px dashed #D4AF37;
+    padding: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+    background-color: #FFFFFF;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* FOOTER */
+
+@media screen and (min-width: 700px) {
+
+    main {
+        padding: 2rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+
+    .color-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    
+}
+
+/* image */
+
+
+section img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 1rem auto;
+}
