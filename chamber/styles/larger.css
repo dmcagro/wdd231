@@ -67,3 +67,141 @@
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+/* =========================
+   MEDIUM SCREEN
+   641px - 1024px
+========================= */
+
+@media screen and (min-width: 641px) {
+
+    #menu-button {
+        display: none;
+    }
+
+    #navigation {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    #navigation a {
+        border: none;
+        padding: 15px 25px;
+    }
+
+    .discover-hero {
+        min-height: 300px;
+    }
+
+    .discover-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        grid-template-areas:
+            "attraction1 attraction1"
+            "attraction2 attraction3"
+            "attraction4 attraction5"
+            "attraction6 attraction6"
+            "attraction7 attraction8";
+    }
+
+    .attraction1 {
+        grid-area: attraction1;
+    }
+
+    .attraction2 {
+        grid-area: attraction2;
+    }
+
+    .attraction3 {
+        grid-area: attraction3;
+    }
+
+    .attraction4 {
+        grid-area: attraction4;
+    }
+
+    .attraction5 {
+        grid-area: attraction5;
+    }
+
+    .attraction6 {
+        grid-area: attraction6;
+    }
+
+    .attraction7 {
+        grid-area: attraction7;
+    }
+
+    .attraction8 {
+        grid-area: attraction8;
+    }
+
+    .footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+}
+
+
+/* =========================
+   LARGE SCREEN
+   1025px AND ABOVE
+========================= */
+
+@media screen and (min-width: 1025px) {
+
+    .header-container {
+        padding: 20px 5%;
+    }
+
+    .site-name h1 {
+        font-size: 1.5rem;
+    }
+
+    .discover-hero {
+        min-height: 350px;
+    }
+
+    .discover-hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(4, 1fr);
+
+        grid-template-areas:
+            "attraction1 attraction1 attraction2 attraction3"
+            "attraction4 attraction5 attraction5 attraction6"
+            "attraction7 attraction8 attraction8 attraction8";
+    }
+
+    .discover-card img {
+        transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    /* Hover effect only on devices that support hover */
+
+    @media (hover: hover) and (pointer: fine) {
+
+        .discover-card:hover img {
+            transform: scale(1.05);
+            filter: brightness(1.1);
+        }
+
+    }
+
+    .discover-card {
+        transition: box-shadow 0.3s ease;
+    }
+
+    .discover-card:hover {
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    }
+
+}

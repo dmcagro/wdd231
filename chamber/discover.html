@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Discover the landmarks, attractions, recreational destinations and cultural sites of Ibadan, Nigeria. Explore the city with the Ibadan Chamber of Commerce.">
+
+    <meta name="author" content="Ibadan Chamber of Commerce">
+
+    <meta property="og:title" content="Discover Ibadan | Ibadan Chamber of Commerce">
+    <meta property="og:description"
+        content="Explore the attractions, landmarks and places of interest in Ibadan, Nigeria.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/ibadan-hero.jpg">
+    <meta property="og:url" content="https://dmcagro.github.io/wdd231/chamber/discover.html">
+
+    <title>Discover Ibadan | Ibadan Chamber of Commerce</title>
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    
+
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="images/chamber-logo.png" alt="Ibadan Chamber of Commerce logo">
+            </a>
+
+            <div class="site-name">
+                <h1>Ibadan Chamber of Commerce</h1>
+                <p>Connecting Businesses. Building Ibadan.</p>
+            </div>
+
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="directory.html">Directory</a>
+            <a href="discover.html" class="active">Discover</a>
+            <a href="join.html">Join</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="discover-hero">
+            <div>
+                <h1>Discover Ibadan</h1>
+                <p>
+                    Explore the history, culture, attractions and
+                    opportunities that make Ibadan a remarkable city.
+                </p>
+            </div>
+        </section>
+
+        <section class="visitor-message">
+            <p id="visit-message" aria-live="polite"></p>
+        </section>
+
+        <section class="discover-intro">
+            <h2>Explore Places of Interest</h2>
+
+            <p>
+                From historical landmarks and cultural attractions
+                to recreational destinations and commercial centres,
+                discover some of the places that make Ibadan special.
+            </p>
+        </section>
+
+        <section id="discover-cards" class="discover-grid" aria-label="Places of interest in Ibadan">
+
+            <!-- JavaScript will generate the eight attraction cards here -->
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h2>Ibadan Chamber of Commerce</h2>
+                <p>Promoting business and economic development in Ibadan.</p>
+            </div>
+
+            <div>
+                <p>Ibadan, Oyo State, Nigeria</p>
+                <p>Email: info@ibadanchamber.com</p>
+                <p>Phone: +234 8032423345</p>
+            </div>
+
+            <div>
+                <p>
+                    &copy; <span id="currentyear"></span>
+                    Ibadan Chamber of Commerce
+                </p>
+                <p>WDD231 Chamber Project</p>
+                <p id="lastModified"></p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
