@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "title": "Fashion Designing - Beginner",
+        "category": "Fashion Design",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "One-on-one practical training",
+        "description": "Learn the fundamentals of fashion designing, including sewing machine operation, basic measurements, fabric handling and garment construction."
+    },
+    {
+        "id": 2,
+        "title": "Fashion Designing - Advanced",
+        "category": "Fashion Design",
+        "level": "Advanced",
+        "duration": "Based on individual learning progress",
+        "format": "One-on-one practical training",
+        "description": "Develop advanced fashion design skills, garment construction techniques, professional finishing and creative outfit production."
+    },
+    {
+        "id": 3,
+        "title": "Pattern Drafting and Garment Construction",
+        "category": "Fashion Design",
+        "level": "Intermediate",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Learn how to take body measurements, draft patterns and transform patterns into well-fitted garments."
+    },
+    {
+        "id": 4,
+        "title": "Aso Ebi and Occasion Wear",
+        "category": "Fashion Design",
+        "level": "Intermediate",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Explore the construction of elegant Nigerian occasion outfits, including stylish traditional and special-event garments."
+    },
+    {
+        "id": 5,
+        "title": "Bridal and Wedding Dress Design",
+        "category": "Fashion Design",
+        "level": "Advanced",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Develop skills in wedding dress construction, fitting, fabric selection, embellishment and professional garment finishing."
+    },
+    {
+        "id": 6,
+        "title": "Photography",
+        "category": "Photography and Media",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Learn photography fundamentals, camera handling, composition, lighting and techniques for creating quality photographs."
+    },
+    {
+        "id": 7,
+        "title": "Videography",
+        "category": "Photography and Media",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Learn video recording, camera movement, framing, lighting and the basic techniques of producing engaging videos."
+    },
+    {
+        "id": 8,
+        "title": "Content Creation",
+        "category": "Photography and Media",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Develop creative skills for planning, producing and presenting engaging digital content for online platforms."
+    },
+    {
+        "id": 9,
+        "title": "Cinematography",
+        "category": "Photography and Media",
+        "level": "Intermediate",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Explore visual storytelling, camera techniques, lighting, shot composition and professional video production."
+    },
+    {
+        "id": 10,
+        "title": "Fabric Beading and Embellishments",
+        "category": "Fashion Crafts",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Learn decorative fabric techniques using beads, stones, crystals and other embellishment materials."
+    },
+    {
+        "id": 11,
+        "title": "Fashion Embroidery",
+        "category": "Fashion Crafts",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Develop embroidery skills for decorating garments and creating attractive fashion designs."
+    },
+    {
+        "id": 12,
+        "title": "Clothing Branding and Monogramming",
+        "category": "Fashion Crafts",
+        "level": "Intermediate",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Explore garment branding, monogramming and decorative techniques used to personalise clothing and fashion products."
+    },
+    {
+        "id": 13,
+        "title": "Shoe Making",
+        "category": "Fashion Accessories",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Learn the fundamentals of footwear production, including material selection, basic construction and finishing."
+    },
+    {
+        "id": 14,
+        "title": "Bag Making",
+        "category": "Fashion Accessories",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Develop practical skills in designing and constructing bags using different materials, patterns and finishing techniques."
+    },
+    {
+        "id": 15,
+        "title": "Makeup Artistry",
+        "category": "Beauty and Personal Care",
+        "level": "Beginner",
+        "duration": "Based on individual learning progress",
+        "format": "Practical training",
+        "description": "Learn makeup application techniques, skin preparation, product selection and professional beauty presentation."
+    }
+]

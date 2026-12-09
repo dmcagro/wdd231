@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore student fashion design projects and creative achievements at DMC Fashion Academy in Ibadan. Discover the work of our fashion trainees.">
+    <meta name="author" content="Olusola Onoja">
+
+    <meta property="og:title" content="Student Showcase | DMC Fashion Academy">
+    <meta property="og:description"
+        content="Explore creative fashion projects and student achievements at DMC Fashion Academy.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://dmcagro.github.io/wdd231/individual-project/images/hero.webp">
+    <meta property="og:url" content="https://dmcagro.github.io/wdd231/individual-project/showcase.html">
+
+    <title>Student Showcase | DMC Fashion Academy</title>
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/main.js" type="module"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="DMC Fashion Academy home">
+                <img src="images/logo.webp" alt="DMC Fashion Academy logo" width="65" height="65">
+            </a>
+
+            <div class="brand-name">
+                <p>DMC Fashion Academy</p>
+                <span>Learn. Create. Become.</span>
+            </div>
+
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">
+                ☰
+            </button>
+        </div>
+
+        <nav id="navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="showcase.html" class="active" aria-current="page">Student Showcase</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <p class="eyebrow">CREATIVITY IN ACTION</p>
+            <h1>Student Fashion Showcase</h1>
+            <p>Celebrating creativity, practical skills and the achievements of our trainees.</p>
+        </section>
+
+        <section class="showcase-intro">
+            <h2>Where Creativity Meets Skill</h2>
+            <p>
+                At DMC Fashion Academy, students learn by doing. Our practical
+                training encourages them to develop their creativity, improve
+                their technical skills and produce professional fashion pieces.
+            </p>
+            <p>
+                Explore some of the creative work produced through our training
+                programmes.
+            </p>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Featured Student Projects</h2>
+
+            <div class="showcase-grid">
+
+                <article class="showcase-card">
+                    <img src="images/project-01.webp" alt="Student fashion design project showing a completed outfit"
+                        width="600" height="750" loading="lazy">
+                    <div class="showcase-card-content">
+                        <h3>Creative Fashion Design</h3>
+                        <p>A student project demonstrating garment construction and creative design.</p>
+                    </div>
+                </article>
+
+                <article class="showcase-card">
+                    <img src="images/project-02.webp" alt="Student's completed fashion outfit" width="600" height="750"
+                        loading="lazy">
+                    <div class="showcase-card-content">
+                        <h3>Contemporary Fashion</h3>
+                        <p>A practical project highlighting creativity, finishing and garment details.</p>
+                    </div>
+                </article>
+
+                <article class="showcase-card">
+                    <img src="images/project-03.webp"
+                        alt="Fashion design trainee displaying a completed creative project" width="600" height="750"
+                        loading="lazy">
+                    <div class="showcase-card-content">
+                        <h3>Fashion Project Presentation</h3>
+                        <p>Student work showcasing practical training and developing professional skills.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="showcase-cta">
+            <h2>Start Your Creative Journey</h2>
+            <p>
+                Interested in learning fashion design or developing your creative skills?
+                Send us an enquiry to learn more about our programmes.
+            </p>
+            <a href="#enquiry-form" class="button primary-button">Make an Enquiry</a>
+        </section>
+
+        <section class="enquiry-section" id="enquiry-form">
+            <h2>Enquire About Our Training Programmes</h2>
+            <p>Complete the form below and submit your enquiry.</p>
+
+            <form action="form-action.html" method="get" class="enquiry-form">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="2">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                </div>
+
+                <div class="form-group">
+                    <label for="programme">Programme of Interest *</label>
+                    <select id="programme" name="programme" required>
+                        <option value="">Select a programme</option>
+                        <option value="Fashion Designing">Fashion Designing</option>
+                        <option value="Photography and Videography">Photography and Videography</option>
+                        <option value="Fabric Beading and Embellishments">Fabric Beading and Embellishments</option>
+                        <option value="Content Creation">Content Creation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Tell us what you would like to know."></textarea>
+                </div>
+
+                <button type="submit" class="button primary-button">
+                    Submit Enquiry
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+
+            <div>
+                <h2>DMC Fashion Academy</h2>
+                <p>Learn from the best. Train from DMC Fashion Academy.</p>
+                <p>Towards perfection!</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="showcase.html">Student Showcase</a>
+            </div>
+
+            <div>
+                <h3>Resources</h3>
+                <a href="attributions.html">Attributions</a>
+                <a href="site-plan.html">Site Plan</a>
+            </div>
+
+            <div>
+                <h3>Project Demonstration</h3>
+                <a href="https://youtube.com/shorts/TDumgAwrfSU?si=qQBp-4GQ2h0NJef7" target="_blank" rel="noopener noreferrer">
+                    Watch Project Video
+                </a>
+            </div>
+
+        </div>
+
+        <p>&copy; <span id="currentyear"></span> DMC Fashion Academy</p>
+        <p id="lastModified"></p>
+    </footer>
+
+</body>
+
+</html>

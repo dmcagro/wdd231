@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="View your enquiry submission to DMC Fashion Academy.">
+    <meta name="author" content="Olusola Onoja">
+
+    <meta property="og:title" content="Enquiry Received | DMC Fashion Academy">
+    <meta property="og:description" content="Your enquiry submission details.">
+    <meta property="og:type" content="website">
+
+    <title>Enquiry Received | DMC Fashion Academy</title>
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/main.js" type="module"></script>
+    <script src="scripts/form-action.js" type="module"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="DMC Fashion Academy home">
+                <img src="images/logo.webp" alt="DMC Fashion Academy logo" width="65" height="65">
+            </a>
+
+            <div class="brand-name">
+                <p>DMC Fashion Academy</p>
+                <span>Learn. Create. Become.</span>
+            </div>
+
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">
+                ☰
+            </button>
+        </div>
+
+        <nav id="navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="showcase.html">Student Showcase</a>
+        </nav>
+    </header>
+
+    <main class="form-result-section">
+
+        <div class="form-result-card">
+            <p class="eyebrow">DMC FASHION ACADEMY</p>
+
+            <h1>Thank You for Your Enquiry!</h1>
+
+            <p>
+                Your submitted information is displayed below.
+                Thank you for your interest in our training programmes.
+            </p>
+
+            <div id="submission-details" aria-live="polite">
+                <p>Loading your submission details...</p>
+            </div>
+
+            <a href="index.html" class="button primary-button">Return to Home</a>
+            <a href="courses.html" class="button secondary-button">Explore Courses</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h2>DMC Fashion Academy</h2>
+                <p>Learn from the best. Train from DMC Fashion Academy.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="showcase.html">Student Showcase</a>
+            </div>
+
+            <div>
+                <h3>Resources</h3>
+                <a href="attributions.html">Attributions</a>
+                <a href="site-plan.html">Site Plan</a>
+            </div>
+        </div>
+
+        <p>&copy; <span id="currentyear"></span> DMC Fashion Academy</p>
+        <p id="lastModified"></p>
+    </footer>
+
+</body>
+
+</html>

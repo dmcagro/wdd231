@@ -1,0 +1,172 @@
+@media screen and (min-width: 768px) {
+
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 35px;
+        padding: 12px;
+    }
+
+    nav a {
+        border: none;
+        padding: 8px 12px;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding: 70px 8%;
+    }
+
+    .hero-content h1 {
+        font-size: 3.3rem;
+    }
+
+    .hero-image {
+        margin-top: 0;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-section,
+    .benefits-section,
+    .cta-section {
+        padding: 65px 10%;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1100px) {
+
+    .hero {
+        padding: 90px 12%;
+    }
+
+    .hero-content h1 {
+        font-size: 3.8rem;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+        @media screen and (min-width: 768px) {
+    
+            .page-banner {
+                padding: 75px 10%;
+            }
+    
+            .page-banner h1 {
+                font-size: 3rem;
+            }
+    
+            .course-controls {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+                gap: 15px;
+            }
+    
+            .course-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+    
+        }
+    
+        @media screen and (min-width: 1100px) {
+    
+            .course-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+    
+        }
+                /* TABLET AND DESKTOP SHOWCASE */
+        
+                @media screen and (min-width: 768px) {
+        
+                    .showcase-grid {
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+        
+                    .gallery-section {
+                        padding: 65px 8%;
+                    }
+        
+                    .showcase-intro,
+                    .attributions-section {
+                        padding: 65px 8%;
+                    }
+        
+                    .enquiry-section {
+                        padding: 65px 8%;
+                    }
+        
+                    .enquiry-form {
+                        padding: 35px;
+                    }
+        
+                }
+        
+        
+                /* LARGE DESKTOP */
+        
+                @media screen and (min-width: 1100px) {
+        
+                    .showcase-grid {
+                        grid-template-columns: repeat(3, 1fr);
+                    }
+        
+                }
+                                /* TABLET AND DESKTOP SHOWCASE */
+                
+                                @media screen and (min-width: 768px) {
+                
+                                    .showcase-grid {
+                                        grid-template-columns: repeat(2, 1fr);
+                                    }
+                
+                                    .gallery-section {
+                                        padding: 65px 8%;
+                                    }
+                
+                                    .showcase-intro,
+                                    .attributions-section {
+                                        padding: 65px 8%;
+                                    }
+                
+                                    .enquiry-section {
+                                        padding: 65px 8%;
+                                    }
+                
+                                    .enquiry-form {
+                                        padding: 35px;
+                                    }
+                
+                                }
+                
+                
+                                /* LARGE DESKTOP */
+                
+                                @media screen and (min-width: 1100px) {
+                
+                                    .showcase-grid {
+                                        grid-template-columns: repeat(3, 1fr);
+                                    }
+                
+                                }
+}
