@@ -1,5 +1,16 @@
-@media screen and (min-width: 700px) {
-    #menuButton {
+/* =========================================
+   DMC FASHION ACADEMY
+   TABLET AND DESKTOP CSS
+   ========================================= */
+
+
+/* 1. TABLET LAYOUT */
+
+@media screen and (min-width: 768px) {
+
+    /* HEADER */
+
+    #menu-button {
         display: none;
     }
 
@@ -7,55 +18,146 @@
         display: flex;
         flex-direction: row;
         justify-content: center;
+        gap: 35px;
+        padding: 12px;
     }
 
     nav a {
-        flex: 1;
-        text-align: center;
-        max-width: 250px;
+        border: none;
+        padding: 8px 12px;
     }
 
-    nav a[aria-current="page"] {
-        border-left: none;
-        border-bottom: 4px solid #e5bd65;
-    }
 
-    .content-grid {
+    /* HOMEPAGE HERO */
+
+    .hero {
         display: grid;
-        grid-template-columns: 2fr 1fr;
-        gap: 1rem;
-        align-items: stretch;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding: 70px 8%;
     }
 
-    .about {
-        grid-column: 1;
-        grid-row: 1;
+    .hero-content h1 {
+        font-size: 3.3rem;
     }
 
-    .photo {
-        grid-column: 2;
-        grid-row: 1;
+    .hero-image {
+        margin-top: 0;
     }
 
-    .certificate {
-        grid-column: 1 / -1;
+
+    /* HOMEPAGE SECTIONS */
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .course-list {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+    .welcome-section,
+    .benefits-section,
+    .cta-section {
+        padding: 65px 10%;
     }
+
+
+    /* PAGE BANNERS */
+
+    .page-banner {
+        padding: 75px 10%;
+    }
+
+    .page-banner h1 {
+        font-size: 3rem;
+    }
+
+
+    /* COURSES */
+
+    .course-controls {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* SHOWCASE */
+
+    .showcase-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-section {
+        padding: 65px 8%;
+    }
+
+    .showcase-intro,
+    .attributions-section {
+        padding: 65px 8%;
+    }
+
+
+    /* ENQUIRY FORM */
+
+    .enquiry-section {
+        padding: 65px 8%;
+    }
+
+    .enquiry-form {
+        padding: 35px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
-@media screen and (min-width: 1000px) {
-    main {
-        padding: 2rem;
+
+/* 2. LARGE DESKTOP LAYOUT */
+
+@media screen and (min-width: 1100px) {
+
+    /* HOMEPAGE */
+
+    .hero {
+        padding: 90px 12%;
     }
 
-    .content-grid {
-        grid-template-columns: 2fr 1fr;
+    .hero-content h1 {
+        font-size: 3.8rem;
     }
 
-    section {
-        padding: 1.5rem;
+    .benefits-grid {
+        grid-template-columns: repeat(4, 1fr);
     }
+
+
+    /* COURSES */
+
+    .course-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+
+    /* SHOWCASE */
+
+    .showcase-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
 }
